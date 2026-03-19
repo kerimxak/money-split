@@ -57,7 +57,7 @@ struct ContentView: View {
             .toolbar{
                 if amountIsFocused {
                     Button("Done"){
-                        amountIsFocused = falseÍ
+                        amountIsFocused = false
                     }
                 }
             }
